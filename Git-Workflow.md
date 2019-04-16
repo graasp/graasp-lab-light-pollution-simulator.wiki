@@ -45,7 +45,7 @@ git branch –d 3/update-readme
 17.	Checkout master and update
 gco master
 git pull origin master
-18.	Release ‘yarn release’
+18.	If first release run `yarn release --first-release` otherwise just `yarn release`.
 19.	Follow instructions to push tag
 git push –follow-tags origin master
 20.	Checkout develop
