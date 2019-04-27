@@ -4,7 +4,7 @@
 2. Follow directions in prompt;
 3. Change (`cd`) to directory that was created;
 4. Create repo in GitHub with same name as directory;
-5. Add URL of repository to local repo: `git remote add origin ...`;
+5. Add URL of repository to local repo: `git remote add origin <url>`;
 6. `git push –u origin master`.
 
 ## Part #1b
