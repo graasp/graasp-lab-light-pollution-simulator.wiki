@@ -28,7 +28,7 @@ closes#3
 ```
 5. Push to feature branch: `git push –u origin 3/update-readme`.
 6. Repeat 3-5 as necessary.
-7. Create PR from feature branch to develop;
+7. Create pull request (PR) from feature branch to develop;
 8. Request review;
 9. Merge PR to develop;
 10. Delete branch remotely;
