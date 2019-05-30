@@ -15,7 +15,7 @@ gco –b develop
 git push –u origin develop
 ```
 
-## Parte #2
+## Part #2
 
 1. Create issue;
 2. Branch from develop to issue feature branch: `gco –b #/<issue>-<desc>`;
